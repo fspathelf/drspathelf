@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Menu, X, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logo from "@/assets/logo.png";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -19,10 +20,7 @@ const Navbar = () => {
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
           <a href="#home" className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-full border-2 border-foreground flex items-center justify-center">
-              <span className="font-serif text-sm font-bold">A</span>
-            </div>
-            <span className="font-serif text-xl font-semibold tracking-wide">Ananda</span>
+            <img src={logo} alt="Logo" className="h-10 w-10 object-contain" />
           </a>
 
           {/* Desktop Nav */}
