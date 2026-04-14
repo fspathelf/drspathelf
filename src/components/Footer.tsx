@@ -1,31 +1,42 @@
-const Footer = () => {
+import logo from "@/assets/logo.png";
+
+interface FooterProps {
+  onProtectedClick: () => void;
+}
+
+const Footer = ({ onProtectedClick }: FooterProps) => {
+  const handleClick = (e: React.MouseEvent) => {
+    e.preventDefault();
+    onProtectedClick();
+  };
+
   return (
     <footer className="border-t border-border py-10 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-        {/* Logo */}
         <div className="flex items-center gap-2">
-          <div className="w-7 h-7 rounded-full border-2 border-foreground flex items-center justify-center">
-            <span className="font-serif text-xs font-bold">A</span>
-          </div>
-          <span className="font-serif text-lg font-semibold">Ananda</span>
+          <img src={logo} alt="Logo" className="h-10 w-10 object-contain" />
         </div>
 
-        {/* Links */}
         <div className="flex items-center gap-6">
-          {["Home", "About", "Classes", "Pricing", "Contact"].map((link) => (
+          {[
+            { label: "Über mich", href: "#about" },
+            { label: "Für Privatpersonen", href: "#private" },
+            { label: "Für Unternehmen", href: "#enterprise" },
+            { label: "Kontakt", href: "#contact" },
+          ].map((link) => (
             <a
-              key={link}
-              href={`#${link.toLowerCase()}`}
+              key={link.label}
+              href={link.href}
+              onClick={handleClick}
               className="font-sans text-sm text-muted-foreground hover:text-foreground transition-colors"
             >
-              {link}
+              {link.label}
             </a>
           ))}
         </div>
 
-        {/* Copyright */}
         <p className="font-sans text-sm text-muted-foreground">
-          © {new Date().getFullYear()} Ananda Yoga. All rights reserved.
+          © {new Date().getFullYear()} Dr. Lisa-Marlen Spathelf. Alle Rechte vorbehalten.
         </p>
       </div>
     </footer>

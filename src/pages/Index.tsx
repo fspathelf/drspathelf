@@ -1,3 +1,4 @@
+import { useState } from "react";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import FeaturesSection from "@/components/FeaturesSection";
@@ -11,23 +12,49 @@ import TestimonialsSection from "@/components/TestimonialsSection";
 import FAQSection from "@/components/FAQSection";
 import NewsletterSection from "@/components/NewsletterSection";
 import Footer from "@/components/Footer";
+import PasswordDialog from "@/components/PasswordDialog";
+
+const SITE_PASSWORD = "Spathelf2026!";
 
 const Index = () => {
+  const [unlocked, setUnlocked] = useState(false);
+  const [dialogOpen, setDialogOpen] = useState(false);
+
+  const handleProtectedClick = () => {
+    if (!unlocked) {
+      setDialogOpen(true);
+    }
+  };
+
+  const handlePasswordSuccess = () => {
+    setUnlocked(true);
+    setDialogOpen(false);
+  };
+
   return (
     <div className="min-h-screen bg-background">
-      <Navbar />
-      <HeroSection />
-      <FeaturesSection />
-      <AboutSection />
-      <ClassesSection />
-      <ScheduleSection />
-      <PricingSection />
-      <RetreatSection />
-      <TeamSection />
-      <TestimonialsSection />
-      <FAQSection />
-      <NewsletterSection />
-      <Footer />
+      <Navbar onProtectedClick={handleProtectedClick} />
+      <HeroSection onProtectedClick={handleProtectedClick} />
+      {unlocked && (
+        <>
+          <FeaturesSection />
+          <AboutSection />
+          <ClassesSection />
+          <ScheduleSection />
+          <PricingSection />
+          <RetreatSection />
+          <TeamSection />
+          <TestimonialsSection />
+          <FAQSection />
+          <NewsletterSection />
+        </>
+      )}
+      <Footer onProtectedClick={handleProtectedClick} />
+      <PasswordDialog
+        open={dialogOpen}
+        onOpenChange={setDialogOpen}
+        onSuccess={handlePasswordSuccess}
+      />
     </div>
   );
 };
