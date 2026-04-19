@@ -2,6 +2,7 @@ import { useState } from "react";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import AboutMeSection from "@/components/AboutMeSection";
+import CollaborationCTASection from "@/components/CollaborationCTASection";
 import OffersSection from "@/components/OffersSection";
 import FeaturesSection from "@/components/FeaturesSection";
 import AboutSection from "@/components/AboutSection";
@@ -40,6 +41,7 @@ const Index = () => {
       <OffersSection onProtectedClick={handleProtectedClick} />
       <TestimonialsSection />
       <AboutMeSection />
+      <CollaborationCTASection />
       {unlocked && (
         <>
           <FeaturesSection />
