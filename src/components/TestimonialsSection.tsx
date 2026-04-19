@@ -17,9 +17,9 @@ const testimonials = [
   },
   {
     image: testimonial3,
-    name: "Julia Hoffmann",
-    role: "Newsletter-Abonnentin",
-    text: "Der Healthy Habits Newsletter ist das Beste, was ich abonniert habe. Wissenschaftlich fundiert, alltagstauglich und ohne Marketing-Bullshit. Ich habe meine Routinen komplett überarbeitet.",
+    name: "Anna Fütterer",
+    role: "Beraterin und Mutter",
+    text: "Der ‚Healthy Habits' Newsletter ist für mich fester Bestandteil meines Alltags geworden. Die Inhalte sind fundiert, verständlich und vor allem direkt umsetzbar. Ich habe meine Routinen Schritt für Schritt verbessert und spüre im Alltag mehr Energie, Klarheit und Balance – ohne mich zu überfordern.",
   },
 ];
 
