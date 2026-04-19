@@ -11,9 +11,9 @@ const testimonials = [
   },
   {
     image: testimonial2,
-    name: "Markus Weber",
-    role: "CEO, Health-Startup",
-    text: "Die wissenschaftliche Beratung von Dr. Spathelf war für unsere Produktentwicklung von unschätzbarem Wert. Evidenzbasiert, fundiert und absolut vertrauenswürdig — genau das, was unser Unternehmen brauchte.",
+    name: "Florian Metz",
+    role: "Geschäftsführer",
+    text: "Lisa hat mir auf Basis meiner Biomarker ein personalisiertes Nährstoffprofil erstellt, das genau auf meinen Bedarf abgestimmt war. Die gezielte Therapie hat mir geholfen, wieder voll in meine Kraft zu kommen. Ich kann Lisa allen empfehlen, die sich gesundheitlich und mental auf höchstem Level bewegen wollen!",
   },
   {
     image: testimonial3,
