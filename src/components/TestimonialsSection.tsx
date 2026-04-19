@@ -5,9 +5,9 @@ import testimonial3 from "@/assets/testimonial-3.jpg";
 const testimonials = [
   {
     image: testimonial1,
-    name: "Anna Schmidt",
-    role: "Unternehmerin, 42",
-    text: "Dank der biomarkerbasierten Nährstofftherapie habe ich endlich verstanden, was meinem Körper wirklich fehlt. Innerhalb weniger Wochen hatte ich spürbar mehr Energie und Klarheit im Alltag.",
+    name: "Axel Sonnenstuhl",
+    role: "Head of eCommerce, TISSO Naturprodukte",
+    text: "Die Zusammenarbeit mit Lisa war für uns bei TISSO ein echter Mehrwert. Sie hat eine fundierte Studie umgesetzt und die Ergebnisse in ein starkes E-Mail-Programm übersetzt. Der ‚Zyklus Coach' macht medizinisches Wissen verständlich und alltagstauglich und hat gleichzeitig Vertrauen aufgebaut und neue Kundinnen gewonnen. Lisa verbindet wissenschaftliche Tiefe mit klarer, kundenzentrierter Kommunikation – genau das macht den Unterschied.",
   },
   {
     image: testimonial2,
