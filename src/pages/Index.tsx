@@ -37,6 +37,7 @@ const Index = () => {
       <Navbar onProtectedClick={handleProtectedClick} />
       <HeroSection onProtectedClick={handleProtectedClick} />
       <OffersSection onProtectedClick={handleProtectedClick} />
+      <TestimonialsSection />
       {unlocked && (
         <>
           <FeaturesSection />
@@ -46,7 +47,6 @@ const Index = () => {
           <PricingSection />
           <RetreatSection />
           <TeamSection />
-          <TestimonialsSection />
           <FAQSection />
           <NewsletterSection />
         </>
