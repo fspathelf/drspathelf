@@ -1,3 +1,4 @@
+import { Linkedin, Instagram } from "lucide-react";
 import logo from "@/assets/logo.png";
 
 interface FooterProps {
@@ -10,20 +11,35 @@ const Footer = ({ onProtectedClick }: FooterProps) => {
     onProtectedClick();
   };
 
-  return (
-    <footer className="border-t border-border py-10 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-        <div className="flex items-center gap-2">
-          <img src={logo} alt="Logo" className="h-10 w-10 object-contain" />
-        </div>
+  const navLinks = [
+    { label: "Über mich", href: "#about" },
+    { label: "Für Privatpersonen", href: "#private" },
+    { label: "Für Unternehmen", href: "#enterprise" },
+    { label: "Kontakt", href: "#contact" },
+    { label: "Newsletter", href: "#newsletter" },
+    { label: "Impressum", href: "#impressum" },
+  ];
 
-        <div className="flex items-center gap-6">
-          {[
-            { label: "Über mich", href: "#about" },
-            { label: "Für Privatpersonen", href: "#private" },
-            { label: "Für Unternehmen", href: "#enterprise" },
-            { label: "Kontakt", href: "#contact" },
-          ].map((link) => (
+  const socials = [
+    {
+      label: "LinkedIn",
+      href: "https://www.linkedin.com",
+      Icon: Linkedin,
+    },
+    {
+      label: "Instagram",
+      href: "https://www.instagram.com",
+      Icon: Instagram,
+    },
+  ];
+
+  return (
+    <footer className="border-t border-border py-12 px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto flex flex-col items-center gap-8">
+        <img src={logo} alt="Logo" className="h-12 w-12 object-contain" />
+
+        <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
+          {navLinks.map((link) => (
             <a
               key={link.label}
               href={link.href}
@@ -35,7 +51,22 @@ const Footer = ({ onProtectedClick }: FooterProps) => {
           ))}
         </div>
 
-        <p className="font-sans text-sm text-muted-foreground">
+        <div className="flex items-center gap-4">
+          {socials.map(({ label, href, Icon }) => (
+            <a
+              key={label}
+              href={href}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={label}
+              className="flex h-10 w-10 items-center justify-center rounded-full bg-gold text-primary-foreground hover:bg-gold-light transition-colors"
+            >
+              <Icon className="h-5 w-5" />
+            </a>
+          ))}
+        </div>
+
+        <p className="font-sans text-sm text-muted-foreground text-center">
           © {new Date().getFullYear()} Dr. Lisa-Marlen Spathelf. Alle Rechte vorbehalten.
         </p>
       </div>
