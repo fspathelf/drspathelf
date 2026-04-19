@@ -10,8 +10,7 @@ const CollaborationCTASection = () => {
             Interesse an einer Zusammenarbeit?
           </h2>
           <p className="font-sans text-base lg:text-lg text-muted-foreground leading-relaxed mb-10 max-w-2xl mx-auto">
-            Ob persönliche Beratung oder Kooperation für dein Unternehmen —
-            lass uns gemeinsam herausfinden, wie ich dich unterstützen kann.
+            {"\n"}
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
