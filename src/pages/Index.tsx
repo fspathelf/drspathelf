@@ -37,9 +37,9 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <Navbar onProtectedClick={handleProtectedClick} />
       <HeroSection onProtectedClick={handleProtectedClick} />
-      <AboutMeSection />
       <OffersSection onProtectedClick={handleProtectedClick} />
       <TestimonialsSection />
+      <AboutMeSection />
       {unlocked && (
         <>
           <FeaturesSection />
