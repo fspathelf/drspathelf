@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
+import OffersSection from "@/components/OffersSection";
 import FeaturesSection from "@/components/FeaturesSection";
 import AboutSection from "@/components/AboutSection";
 import ClassesSection from "@/components/ClassesSection";
@@ -35,6 +36,7 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <Navbar onProtectedClick={handleProtectedClick} />
       <HeroSection onProtectedClick={handleProtectedClick} />
+      <OffersSection onProtectedClick={handleProtectedClick} />
       {unlocked && (
         <>
           <FeaturesSection />
