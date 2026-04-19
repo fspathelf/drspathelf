@@ -1,52 +1,63 @@
-import { Star } from "lucide-react";
+import testimonial1 from "@/assets/testimonial-1.jpg";
+import testimonial2 from "@/assets/testimonial-2.jpg";
+import testimonial3 from "@/assets/testimonial-3.jpg";
 
 const testimonials = [
   {
-    name: "Jessica Reynolds",
-    rating: 5,
-    text: "Samadhi Yoga Studio has completely transformed my life. The instructors are incredibly knowledgeable and create such a welcoming environment. I've seen improvements in both my physical and mental health.",
+    image: testimonial1,
+    name: "Anna Schmidt",
+    role: "Unternehmerin, 42",
+    text: "Dank der biomarkerbasierten Nährstofftherapie habe ich endlich verstanden, was meinem Körper wirklich fehlt. Innerhalb weniger Wochen hatte ich spürbar mehr Energie und Klarheit im Alltag.",
   },
   {
-    name: "Michael Torres",
-    rating: 5,
-    text: "I was a complete beginner when I started at Samadhi, and the team made me feel so comfortable. The Hatha Basics class was the perfect starting point. Now I attend classes three times a week!",
+    image: testimonial2,
+    name: "Markus Weber",
+    role: "CEO, Health-Startup",
+    text: "Die wissenschaftliche Beratung von Dr. Spathelf war für unsere Produktentwicklung von unschätzbarem Wert. Evidenzbasiert, fundiert und absolut vertrauenswürdig — genau das, was unser Unternehmen brauchte.",
   },
   {
-    name: "Priya Sharma",
-    rating: 5,
-    text: "The prenatal yoga classes with Emma were exactly what I needed during my pregnancy. Her expertise and gentle guidance made every session feel safe and deeply relaxing.",
+    image: testimonial3,
+    name: "Julia Hoffmann",
+    role: "Newsletter-Abonnentin",
+    text: "Der Healthy Habits Newsletter ist das Beste, was ich abonniert habe. Wissenschaftlich fundiert, alltagstauglich und ohne Marketing-Bullshit. Ich habe meine Routinen komplett überarbeitet.",
   },
 ];
 
 const TestimonialsSection = () => {
   return (
-    <section id="testimonials" className="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-cream-dark/30">
+    <section id="testimonials" className="py-20 lg:py-28 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <p className="text-primary font-sans text-sm uppercase tracking-widest mb-3">Testimonials</p>
-          <h2 className="font-serif text-3xl lg:text-4xl font-medium text-foreground">What Our Students Say</h2>
+          <p className="text-primary font-sans text-sm uppercase tracking-widest mb-3">
+            Stimmen
+          </p>
+          <h2 className="font-serif text-3xl lg:text-4xl font-medium text-foreground">
+            Was Klient:innen sagen
+          </h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {testimonials.map((testimonial) => (
-            <div key={testimonial.name} className="bg-background rounded-2xl p-6 border border-border">
-              <div className="flex mb-4">
-                {[...Array(testimonial.rating)].map((_, i) => (
-                  <Star key={i} className="h-4 w-4 fill-primary text-primary" />
-                ))}
-              </div>
-              <p className="font-sans text-sm text-muted-foreground leading-relaxed mb-5 italic">
-                "{testimonial.text}"
+          {testimonials.map((t) => (
+            <article
+              key={t.name}
+              className="bg-cream-dark/40 rounded-2xl p-8 flex flex-col items-center text-center"
+            >
+              <img
+                src={t.image}
+                alt={t.name}
+                className="w-24 h-24 rounded-full object-cover mb-6"
+                loading="lazy"
+                width={512}
+                height={512}
+              />
+              <p className="font-serif text-base lg:text-lg italic text-foreground leading-relaxed mb-6">
+                „{t.text}"
               </p>
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-sage-light flex items-center justify-center">
-                  <span className="font-serif text-sm font-medium text-sage">
-                    {testimonial.name.split(" ").map((n) => n[0]).join("")}
-                  </span>
-                </div>
-                <span className="font-sans text-sm font-medium text-foreground">{testimonial.name}</span>
+              <div className="mt-auto">
+                <p className="font-sans font-medium text-foreground">{t.name}</p>
+                <p className="font-sans text-sm text-muted-foreground">{t.role}</p>
               </div>
-            </div>
+            </article>
           ))}
         </div>
       </div>

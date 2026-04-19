@@ -47,7 +47,6 @@ const Index = () => {
           <PricingSection />
           <RetreatSection />
           <TeamSection />
-          <TestimonialsSection />
           <FAQSection />
           <NewsletterSection />
         </>
