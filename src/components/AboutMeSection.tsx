@@ -28,14 +28,25 @@ const AboutMeSection = () => {
           <h2 className="font-serif text-4xl lg:text-5xl xl:text-6xl font-medium text-foreground leading-tight mb-6">
             Über mich
           </h2>
-          <p className="font-sans text-base lg:text-lg text-muted-foreground leading-relaxed mb-8">
-            Ich bin Dr. Lisa-Marlen Spathelf — Ärztin, Nährstoffexpertin und Coach.
-            Meine Arbeit verbindet medizinische Tiefe mit klarer, alltagstauglicher
-            Kommunikation. Ich helfe Privatpersonen und Unternehmen dabei,
-            wissenschaftlich fundierte Entscheidungen für mehr Gesundheit, Energie
-            und Klarheit zu treffen — biomarkerbasiert, evidenzbasiert und immer
-            persönlich.
-          </p>
+          <div className="font-sans text-base lg:text-lg text-muted-foreground leading-relaxed mb-8 space-y-4">
+            <p>
+              Ich bin Lisa-Marlen Spathelf, Ärztin, Nährstoffexpertin und
+              medizinische Beraterin. Mich treibt die Frage an, wie wir Gesundheit
+              langfristig erhalten können. Mit einem klaren Fokus auf Prävention,
+              Longevity und natürliche, körpernahe Ansätze.
+            </p>
+            <p>
+              In meiner Arbeit verbinde ich medizinisches Wissen mit konkreter
+              Umsetzung im Alltag. Ich entwickle individuelle Nährstoffstrategien
+              auf Basis deiner Werte und aktueller wissenschaftlicher
+              Erkenntnisse. So, dass sie wirklich zu dir passen und umsetzbar sind.
+            </p>
+            <p>
+              Neben der Arbeit mit Privatpersonen begleite ich auch Unternehmen im
+              Bereich Nahrungsergänzung: von der Produktentwicklung bis zur
+              gezielten Ansprache der richtigen Zielgruppe.
+            </p>
+          </div>
 
           <div className="flex flex-wrap gap-3">
             {badges.map((badge) => (
