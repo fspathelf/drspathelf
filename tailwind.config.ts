@@ -61,6 +61,7 @@ export default {
         },
         cream: {
           DEFAULT: "hsl(var(--cream))",
+          warm: "hsl(var(--cream-warm))",
           dark: "hsl(var(--cream-dark))",
         },
         brown: {
