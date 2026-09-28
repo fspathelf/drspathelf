@@ -46,7 +46,7 @@ const benefits = [
 ];
 
 const NewsletterWelcome = () => (
-  <main className="min-h-screen bg-background text-foreground">
+  <main className="min-h-screen bg-cream-warm text-foreground">
     <header className="absolute inset-x-0 top-0 z-20">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8">
         <Link to="/" aria-label="Zur Startseite" className="flex items-center gap-3">
