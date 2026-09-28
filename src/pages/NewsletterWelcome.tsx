@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/logo.png";
 import lisaPortrait from "@/assets/lisa-newsletter.png";
-import signatureAsset from "@/assets/signature.png.asset.json";
+import signatureAsset from "@/assets/signature.png";
 
 const WhatsAppIcon = ({ className, fill }: { className?: string; fill?: string }) => (
   <svg viewBox="0 0 24 24" className={className} fill={fill} xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
