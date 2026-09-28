@@ -1,8 +1,10 @@
-import { ArrowLeft, ArrowUpRight, Check, HeartPulse, Leaf, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Mail } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/logo.png";
 import lisaPortrait from "@/assets/lisa-newsletter.png";
+
+const whatsappGroupUrl = "https://chat.whatsapp.com/JMXD6TgQrPT8Ayw38RXkoN?utm_source=healtyhabits.beehiiv.com&utm_medium=newsletter&utm_campaign=willkommen-bei-healthy-habits";
 
 const newsletterIssues = [
   { date: "07. Juni 2026", title: "Mein Mikronährstoffguide für Schwangerschaft & Stillzeit", description: "Ein fundierter Leitfaden für eine bedarfsgerechte Versorgung in einer besonderen Lebensphase.", href: "https://healtyhabits.beehiiv.com/p/mikronaehrstoffguide-schwangerschaft-stillzeit" },
@@ -13,11 +15,27 @@ const newsletterIssues = [
   { date: "09. November 2025", title: "So kommst du infektfrei durch den Winter", description: "Eine 111-Tage-Challenge für starke Abwehrkräfte und gesunde Winterroutinen.", href: "https://healtyhabits.beehiiv.com/p/infektfrei-winter-challenge" },
 ];
 
-const focusAreas = [
-  { icon: ShieldCheck, label: "Immunsystem" },
-  { icon: Leaf, label: "Darmgesundheit" },
-  { icon: HeartPulse, label: "Entzündungshemmung" },
-  { icon: Sparkles, label: "Stressresilienz" },
+const benefits = [
+  {
+    title: "Wissen, das du direkt umsetzen kannst.",
+    text: "Ich übersetze aktuelle Forschung zu Healthy Longevity in kleine, konkrete Schritte für deinen Alltag. Ohne Hype und ohne dass du jedem neuen Trend hinterherlaufen musst.",
+  },
+  {
+    title: "Gewohnheiten, die bleiben.",
+    text: "Wir suchen uns gemeinsam einzelne Healthy Habits aus und bauen sie Schritt für Schritt ein, bis sie ganz selbstverständlich die ersetzen, die dir nicht guttun.",
+  },
+  {
+    title: "Menschen, die dich mitziehen.",
+    text: "Allein dranzubleiben ist schwer, zusammen geht es leichter. In der Community tauschst du dich mit anderen aus, holst dir Motivation und merkst, dass du nicht die Einzige oder der Einzige bist, der mal hängt.",
+  },
+  {
+    title: "Expertinnen und Experten live.",
+    text: "In regelmäßigen Live-Sessions und Webinaren kannst du deine Fragen direkt stellen.",
+  },
+  {
+    title: "Echte Begegnungen vor Ort.",
+    text: "In lokalen Gruppen lernst du Gleichgesinnte kennen und kannst gesunde Gewohnheiten gemeinsam leben, ob beim Spaziergang, beim Sport oder beim Kochen.",
+  },
 ];
 
 const NewsletterWelcome = () => (
@@ -44,30 +62,47 @@ const NewsletterWelcome = () => (
             Anmeldung erfolgreich bestätigt
           </div>
           <p className="mb-4 font-sans text-sm uppercase tracking-[0.18em] text-primary">Healthy Habits Newsletter</p>
-          <h1 className="mb-7 font-serif text-5xl font-medium leading-[1.05] sm:text-6xl lg:text-7xl">Schön, dass du da bist.</h1>
-          <p className="max-w-xl font-sans text-lg leading-relaxed text-primary-foreground/85 sm:text-xl">Ab jetzt bekommst du medizinisches Wissen, das verständlich wird – und kleine Gewohnheiten, die im echten Leben einen Unterschied machen.</p>
-          <p className="mt-8 font-serif text-xl italic text-primary-foreground/90">Herzlich willkommen,<br />Lisa</p>
+          <h1 className="mb-5 font-serif text-5xl font-medium leading-[1.05] sm:text-6xl lg:text-7xl">Schön, dass du da bist.</h1>
+          <p className="mb-6 font-serif text-2xl italic text-primary sm:text-3xl">Ab jetzt wird gesund leben leichter.</p>
         </div>
       </div>
     </section>
 
     <section className="px-5 py-20 sm:px-8 lg:py-28">
-      <div className="mx-auto grid max-w-7xl gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
-        <div>
-          <p className="mb-3 font-sans text-sm uppercase tracking-[0.18em] text-primary">Dein nächster Schritt</p>
-          <h2 className="font-serif text-4xl font-medium leading-tight sm:text-5xl">Gesundheit darf verständlich sein.</h2>
-        </div>
-        <div>
-          <p className="font-sans text-lg leading-relaxed text-muted-foreground">Healthy Habits übersetzt aktuelle medizinische Erkenntnisse in konkrete Micro-Habits. Ohne Überforderung, ohne leere Versprechen – dafür mit fundierter Einordnung und Ideen, die du direkt in deinen Alltag integrieren kannst.</p>
-          <div className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-border bg-border">
-            {focusAreas.map(({ icon: Icon, label }) => (
-              <div key={label} className="flex min-h-28 flex-col justify-center gap-3 bg-background p-5 sm:flex-row sm:items-center">
-                <Icon className="h-6 w-6 shrink-0 text-secondary" />
-                <span className="font-sans text-sm font-medium sm:text-base">{label}</span>
+      <div className="mx-auto max-w-4xl">
+        <p className="font-sans text-lg leading-relaxed text-muted-foreground sm:text-xl">Du weißt längst, dass Bewegung, guter Schlaf, gutes Essen und weniger Stress dir guttun. Das Wissen ist selten das Problem. Schwierig ist es, das im echten Leben durchzuziehen: neben Job, Kindern, Terminen und Tagen, an denen einfach nichts klappt.</p>
+        <p className="mt-7 font-serif text-2xl font-medium text-foreground sm:text-3xl">Genau dabei unterstützt dich Healthy Habits.</p>
+
+        <h2 className="mt-16 font-serif text-4xl font-medium leading-tight sm:text-5xl">Das bekommst du:</h2>
+        <ul className="mt-10 space-y-8">
+          {benefits.map((benefit, index) => (
+            <li key={benefit.title} className="flex gap-6">
+              <span className="font-serif text-3xl text-primary">{String(index + 1).padStart(2, "0")}</span>
+              <div>
+                <p className="mb-2 font-sans text-lg font-semibold sm:text-xl">{benefit.title}</p>
+                <p className="font-sans leading-relaxed text-muted-foreground">{benefit.text}</p>
               </div>
-            ))}
-          </div>
+            </li>
+          ))}
+        </ul>
+
+        <div className="mt-14 rounded-lg border border-border bg-cream-dark/50 p-7 sm:p-9">
+          <Button asChild size="lg" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 sm:w-auto">
+            <a href={whatsappGroupUrl} target="_blank" rel="noreferrer" className="!whitespace-normal h-auto min-h-11 text-left leading-snug"><MessageCircle className="mr-2 h-4 w-4 shrink-0" /> Jetzt der Healthy Habits Community auf WhatsApp beitreten</a>
+          </Button>
+          <p className="mt-6 flex items-start gap-3 font-sans text-sm leading-relaxed text-muted-foreground">
+            <Mail className="mt-0.5 h-4 w-4 shrink-0 text-secondary" />
+            <span>Damit dich nichts verpasst: Speichere <span className="font-semibold text-foreground">lisa@newsletter.drspathelf.de</span> als Kontakt. So landen deine Healthy Habits im Posteingang und nicht im Spam.</span>
+          </p>
         </div>
+
+        <div className="mt-16">
+          <h2 className="font-serif text-3xl font-medium sm:text-4xl">Und jetzt zu dir:</h2>
+          <p className="mt-5 font-sans text-lg leading-relaxed text-muted-foreground">Welche Gewohnheit möchtest du gerade gern in deinem Leben etablieren, und welche würdest du lieber loswerden? Teil es in der Community oder antworte einfach auf meine nächste Mail. Ich lese alles.</p>
+        </div>
+
+        <p className="mt-14 font-serif text-2xl italic text-foreground">Schön, dass du dabei bist!</p>
+        <p className="mt-2 font-serif text-xl text-primary">Lisa</p>
       </div>
     </section>
 
