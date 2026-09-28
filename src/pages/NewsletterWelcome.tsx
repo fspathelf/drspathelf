@@ -114,7 +114,7 @@ const NewsletterWelcome = () => (
         </div>
 
         <p className="mt-14 font-serif text-2xl italic text-foreground">Schön, dass du dabei bist!</p>
-        <img src={signatureAsset.url} alt="Unterschrift: deine Lisa-Marlen" className="mt-6 h-16 w-auto sm:h-20" />
+        <img src={signatureAsset} alt="Unterschrift: deine Lisa-Marlen" className="mt-6 h-16 w-auto sm:h-20" />
         <p className="mt-2 font-serif text-xl text-primary">Lisa-Marlen</p>
       </div>
     </section>
