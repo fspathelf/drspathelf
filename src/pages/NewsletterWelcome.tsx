@@ -96,7 +96,7 @@ const NewsletterWelcome = () => (
           <Button asChild size="lg" className="w-full bg-[#25D366] text-white hover:bg-[#1EBE5D] sm:w-auto">
             <a href={whatsappGroupUrl} target="_blank" rel="noreferrer" className="!whitespace-normal h-auto min-h-11 text-left leading-snug items-stretch">
               <span className="mr-3 flex items-center" aria-hidden="true">
-                <WhatsAppIcon className="h-[80%] w-auto" fill="currentColor" />
+                <WhatsAppIcon className="!h-[80%] !w-auto" fill="currentColor" />
               </span>
               Jetzt der Healthy Habits Community auf WhatsApp beitreten
             </a>
