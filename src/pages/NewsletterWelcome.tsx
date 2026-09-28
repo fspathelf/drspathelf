@@ -69,22 +69,40 @@ const NewsletterWelcome = () => (
     </section>
 
     <section className="px-5 py-20 sm:px-8 lg:py-28">
-      <div className="mx-auto grid max-w-7xl gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
-        <div>
-          <p className="mb-3 font-sans text-sm uppercase tracking-[0.18em] text-primary">Dein nächster Schritt</p>
-          <h2 className="font-serif text-4xl font-medium leading-tight sm:text-5xl">Gesundheit darf verständlich sein.</h2>
-        </div>
-        <div>
-          <p className="font-sans text-lg leading-relaxed text-muted-foreground">Healthy Habits übersetzt aktuelle medizinische Erkenntnisse in konkrete Micro-Habits. Ohne Überforderung, ohne leere Versprechen – dafür mit fundierter Einordnung und Ideen, die du direkt in deinen Alltag integrieren kannst.</p>
-          <div className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-border bg-border">
-            {focusAreas.map(({ icon: Icon, label }) => (
-              <div key={label} className="flex min-h-28 flex-col justify-center gap-3 bg-background p-5 sm:flex-row sm:items-center">
-                <Icon className="h-6 w-6 shrink-0 text-secondary" />
-                <span className="font-sans text-sm font-medium sm:text-base">{label}</span>
+      <div className="mx-auto max-w-4xl">
+        <p className="font-sans text-lg leading-relaxed text-muted-foreground sm:text-xl">Du weißt längst, dass Bewegung, guter Schlaf, gutes Essen und weniger Stress dir guttun. Das Wissen ist selten das Problem. Schwierig ist es, das im echten Leben durchzuziehen: neben Job, Kindern, Terminen und Tagen, an denen einfach nichts klappt.</p>
+        <p className="mt-7 font-serif text-2xl font-medium text-foreground sm:text-3xl">Genau dabei unterstützt dich Healthy Habits.</p>
+
+        <h2 className="mt-16 font-serif text-4xl font-medium leading-tight sm:text-5xl">Das bekommst du:</h2>
+        <ul className="mt-10 space-y-8">
+          {benefits.map((benefit, index) => (
+            <li key={benefit.title} className="flex gap-6">
+              <span className="font-serif text-3xl text-primary">{String(index + 1).padStart(2, "0")}</span>
+              <div>
+                <p className="mb-2 font-sans text-lg font-semibold sm:text-xl">{benefit.title}</p>
+                <p className="font-sans leading-relaxed text-muted-foreground">{benefit.text}</p>
               </div>
-            ))}
-          </div>
+            </li>
+          ))}
+        </ul>
+
+        <div className="mt-14 rounded-lg border border-border bg-cream-dark/50 p-7 sm:p-9">
+          <Button asChild size="lg" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 sm:w-auto">
+            <a href={whatsappGroupUrl} target="_blank" rel="noreferrer"><MessageCircle className="mr-2 h-4 w-4" /> Jetzt der Healthy Habits Community auf WhatsApp beitreten</a>
+          </Button>
+          <p className="mt-6 flex items-start gap-3 font-sans text-sm leading-relaxed text-muted-foreground">
+            <Mail className="mt-0.5 h-4 w-4 shrink-0 text-secondary" />
+            <span>Damit dich nichts verpasst: Speichere <span className="font-semibold text-foreground">lisa@newsletter.drspathelf.de</span> als Kontakt. So landen deine Healthy Habits im Posteingang und nicht im Spam.</span>
+          </p>
         </div>
+
+        <div className="mt-16">
+          <h2 className="font-serif text-3xl font-medium sm:text-4xl">Und jetzt zu dir:</h2>
+          <p className="mt-5 font-sans text-lg leading-relaxed text-muted-foreground">Welche Gewohnheit möchtest du gerade gern in deinem Leben etablieren, und welche würdest du lieber loswerden? Teil es in der Community oder antworte einfach auf meine nächste Mail. Ich lese alles.</p>
+        </div>
+
+        <p className="mt-14 font-serif text-2xl italic text-foreground">Schön, dass du dabei bist!</p>
+        <p className="mt-2 font-serif text-xl text-primary">Lisa</p>
       </div>
     </section>
 
