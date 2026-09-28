@@ -1,8 +1,10 @@
-import { ArrowLeft, ArrowUpRight, Check, HeartPulse, Leaf, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Mail } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/logo.png";
 import lisaPortrait from "@/assets/lisa-newsletter.png";
+
+const whatsappGroupUrl = "https://chat.whatsapp.com/JMXD6TgQrPT8Ayw38RXkoN?utm_source=healtyhabits.beehiiv.com&utm_medium=newsletter&utm_campaign=willkommen-bei-healthy-habits";
 
 const newsletterIssues = [
   { date: "07. Juni 2026", title: "Mein Mikronährstoffguide für Schwangerschaft & Stillzeit", description: "Ein fundierter Leitfaden für eine bedarfsgerechte Versorgung in einer besonderen Lebensphase.", href: "https://healtyhabits.beehiiv.com/p/mikronaehrstoffguide-schwangerschaft-stillzeit" },
@@ -13,11 +15,27 @@ const newsletterIssues = [
   { date: "09. November 2025", title: "So kommst du infektfrei durch den Winter", description: "Eine 111-Tage-Challenge für starke Abwehrkräfte und gesunde Winterroutinen.", href: "https://healtyhabits.beehiiv.com/p/infektfrei-winter-challenge" },
 ];
 
-const focusAreas = [
-  { icon: ShieldCheck, label: "Immunsystem" },
-  { icon: Leaf, label: "Darmgesundheit" },
-  { icon: HeartPulse, label: "Entzündungshemmung" },
-  { icon: Sparkles, label: "Stressresilienz" },
+const benefits = [
+  {
+    title: "Wissen, das du direkt umsetzen kannst.",
+    text: "Ich übersetze aktuelle Forschung zu Healthy Longevity in kleine, konkrete Schritte für deinen Alltag. Ohne Hype und ohne dass du jedem neuen Trend hinterherlaufen musst.",
+  },
+  {
+    title: "Gewohnheiten, die bleiben.",
+    text: "Wir suchen uns gemeinsam einzelne Healthy Habits aus und bauen sie Schritt für Schritt ein, bis sie ganz selbstverständlich die ersetzen, die dir nicht guttun.",
+  },
+  {
+    title: "Menschen, die dich mitziehen.",
+    text: "Allein dranzubleiben ist schwer, zusammen geht es leichter. In der Community tauschst du dich mit anderen aus, holst dir Motivation und merkst, dass du nicht die Einzige oder der Einzige bist, der mal hängt.",
+  },
+  {
+    title: "Expertinnen und Experten live.",
+    text: "In regelmäßigen Live-Sessions und Webinaren kannst du deine Fragen direkt stellen.",
+  },
+  {
+    title: "Echte Begegnungen vor Ort.",
+    text: "In lokalen Gruppen lernst du Gleichgesinnte kennen und kannst gesunde Gewohnheiten gemeinsam leben, ob beim Spaziergang, beim Sport oder beim Kochen.",
+  },
 ];
 
 const NewsletterWelcome = () => (
@@ -43,10 +61,7 @@ const NewsletterWelcome = () => (
             <span className="flex h-5 w-5 items-center justify-center rounded-full bg-primary"><Check className="h-3 w-3" /></span>
             Anmeldung erfolgreich bestätigt
           </div>
-          <p className="mb-4 font-sans text-sm uppercase tracking-[0.18em] text-primary">Healthy Habits Newsletter</p>
-          <h1 className="mb-7 font-serif text-5xl font-medium leading-[1.05] sm:text-6xl lg:text-7xl">Schön, dass du da bist.</h1>
-          <p className="max-w-xl font-sans text-lg leading-relaxed text-primary-foreground/85 sm:text-xl">Ab jetzt bekommst du medizinisches Wissen, das verständlich wird – und kleine Gewohnheiten, die im echten Leben einen Unterschied machen.</p>
-          <p className="mt-8 font-serif text-xl italic text-primary-foreground/90">Herzlich willkommen,<br />Lisa</p>
+          <p className="max-w-xl font-sans text-lg leading-relaxed text-primary-foreground/85 sm:text-xl">Ab jetzt wird gesund leben leichter.</p>
         </div>
       </div>
     </section>
