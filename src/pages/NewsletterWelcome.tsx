@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowUpRight, Check, MessageCircle, Mail } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Check, Mail } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/logo.png";
@@ -87,8 +87,11 @@ const NewsletterWelcome = () => (
         </ul>
 
         <div className="mt-14 rounded-lg border border-border bg-cream-dark/50 p-7 sm:p-9">
-          <Button asChild size="lg" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 sm:w-auto">
-            <a href={whatsappGroupUrl} target="_blank" rel="noreferrer" className="!whitespace-normal h-auto min-h-11 text-left leading-snug"><MessageCircle className="mr-2 h-4 w-4 shrink-0" /> Jetzt der Healthy Habits Community auf WhatsApp beitreten</a>
+          <Button asChild size="lg" className="w-full bg-[#25D366] text-white hover:bg-[#1EBE5D] sm:w-auto">
+            <a href={whatsappGroupUrl} target="_blank" rel="noreferrer" className="!whitespace-normal h-auto min-h-11 text-left leading-snug">
+              <WhatsAppIcon className="mr-2 h-4 w-4 shrink-0" fill="currentColor" />
+              Jetzt der Healthy Habits Community auf WhatsApp beitreten
+            </a>
           </Button>
           <p className="mt-6 flex items-start gap-3 font-sans text-sm leading-relaxed text-muted-foreground">
             <Mail className="mt-0.5 h-4 w-4 shrink-0 text-secondary" />
