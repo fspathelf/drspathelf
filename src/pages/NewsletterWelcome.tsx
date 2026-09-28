@@ -64,7 +64,6 @@ const NewsletterWelcome = () => (
           <p className="mb-4 font-sans text-sm uppercase tracking-[0.18em] text-primary">Healthy Habits Newsletter</p>
           <h1 className="mb-5 font-serif text-5xl font-medium leading-[1.05] sm:text-6xl lg:text-7xl">Schön, dass du da bist.</h1>
           <p className="mb-6 font-serif text-2xl italic text-primary sm:text-3xl">Ab jetzt wird gesund leben leichter.</p>
-          <p className="max-w-xl font-sans text-lg leading-relaxed text-primary-foreground/85 sm:text-xl">Genau dabei unterstützt dich Healthy Habits.</p>
         </div>
       </div>
     </section>
