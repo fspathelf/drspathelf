@@ -26,7 +26,7 @@ const HeroSection = ({ onProtectedClick }: HeroSectionProps) => {
                 Dr. med. Lisa-Marlen Spathelf
               </h1>
               <p className="text-primary-foreground/80 font-sans text-xs sm:text-sm uppercase tracking-[0.2em] mb-6">
-                Ärztin | Prävention · Naturmedizin · Healthy Longevity
+                Ärztin | Prävention · Healthy Longevity · Naturmedizin
               </p>
               <p className="font-serif text-lg lg:text-xl text-primary-foreground/90 italic mb-12">
                 Moderne Medizin trifft auf das Wissen der Natur.
