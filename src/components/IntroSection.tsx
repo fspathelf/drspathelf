@@ -7,7 +7,7 @@ const IntroSection = () => {
         </h2>
         <p className="font-sans text-base lg:text-[1.0625rem] text-muted-foreground leading-relaxed">
           Ich verbinde medizinisches Wissen mit dem, was unser Körper von Natur aus braucht. Prävention bedeutet für
-          mich, ganzheitlich hinzuschauen, die Grundlagen – Schlaf, Bewegung, Ernährung, Naturkontakt und Regeneration –
+          mich, ganzheitlich hinzuschauen, die Grundlagen (Schlaf, Bewegung, Ernährung, Naturkontakt und Regeneration)
           zu stärken und dort gezielt mit moderner Diagnostik und Nährstoffen zu ergänzen, wo es sinnvoll ist.
         </p>
         <div className="mx-auto mt-8 lg:mt-10 h-px w-12 bg-primary/60" />
