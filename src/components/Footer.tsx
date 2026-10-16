@@ -1,4 +1,5 @@
 import { Linkedin, Instagram } from "lucide-react";
+import { Link } from "react-router-dom";
 import logo from "@/assets/logo.png";
 
 interface FooterProps {
@@ -13,11 +14,11 @@ const Footer = ({ onProtectedClick }: FooterProps) => {
 
   const navLinks = [
     { label: "Über mich", href: "#about" },
-    { label: "Für Privatpersonen", href: "#private" },
     { label: "Für Unternehmen", href: "#enterprise" },
+    { label: "Für Privatpersonen", href: "#private" },
+    { label: "Referenzen", href: "#references" },
     { label: "Kontakt", href: "#contact" },
     { label: "Newsletter", href: "#newsletter" },
-    { label: "Impressum", href: "#impressum" },
   ];
 
   const socials = [
@@ -43,12 +44,14 @@ const Footer = ({ onProtectedClick }: FooterProps) => {
             <a
               key={link.label}
               href={link.href}
-              onClick={handleClick}
+              onClick={link.href === "#newsletter" ? handleClick : undefined}
               className="font-sans text-sm text-muted-foreground hover:text-foreground transition-colors"
             >
               {link.label}
             </a>
           ))}
+          <Link to="/impressum" className="font-sans text-sm text-muted-foreground hover:text-foreground transition-colors">Impressum</Link>
+          <Link to="/datenschutz" className="font-sans text-sm text-muted-foreground hover:text-foreground transition-colors">Datenschutz</Link>
         </div>
 
         <div className="flex items-center gap-4">

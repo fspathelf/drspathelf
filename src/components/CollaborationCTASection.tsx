@@ -10,7 +10,7 @@ const CollaborationCTASection = () => {
             Interesse an einer Zusammenarbeit?
           </h2>
           <p className="font-sans text-base lg:text-lg text-muted-foreground leading-relaxed mb-10 max-w-2xl mx-auto">
-            {"\n"}
+            Lassen Sie uns gemeinsam besprechen, wie wissenschaftliche Expertise Ihre Produkte und Ihre Marke stärken kann.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -19,7 +19,7 @@ const CollaborationCTASection = () => {
               className="rounded-full px-8 py-6 text-base font-sans"
               asChild
             >
-              <a href="#schedule">
+              <a href="#contact">
                 <Calendar className="mr-2 h-5 w-5" />
                 Termin auswählen
               </a>
@@ -30,7 +30,7 @@ const CollaborationCTASection = () => {
               className="rounded-full px-8 py-6 text-base font-sans border-foreground/20"
               asChild
             >
-              <a href="mailto:kontakt@drspathelf.de?subject=Kooperationsanfrage">
+              <a href="#contact">
                 <Handshake className="mr-2 h-5 w-5" />
                 Kooperation anfragen
               </a>

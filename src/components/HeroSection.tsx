@@ -2,11 +2,7 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroImg from "@/assets/hero-yoga.jpg";
 
-interface HeroSectionProps {
-  onProtectedClick: () => void;
-}
-
-const HeroSection = ({ onProtectedClick }: HeroSectionProps) => {
+const HeroSection = () => {
   return (
     <section id="home" className="pt-20 lg:pt-24 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
@@ -26,25 +22,25 @@ const HeroSection = ({ onProtectedClick }: HeroSectionProps) => {
                 Dr. med. Lisa-Marlen Spathelf
               </h1>
               <p className="text-primary-foreground/80 font-sans text-xs sm:text-[0.8125rem] uppercase tracking-[0.2em] mb-6">
-                Ärztin | Prävention · Healthy Longevity · Naturmedizin
+                WISSENSCHAFTLICHE EXPERTIN FÜR MIKRONÄHRSTOFFE &amp; PERSONALISIERTE NAHRUNGSERGÄNZUNG
               </p>
               <p className="font-serif text-lg lg:text-[1.125rem] text-primary-foreground/90 italic mb-12">
-                Moderne Medizin trifft auf das Wissen der Natur.
+                Ich mache aus Nahrungsergänzungsmitteln wirksame, glaubwürdige Produkte.
               </p>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4">
               <Button
-                onClick={onProtectedClick}
+                asChild
                 className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full px-8 py-6 text-base font-sans"
               >
-                Für Privatpersonen <ArrowRight className="ml-2 h-4 w-4" />
+                <a href="#enterprise">Für Unternehmen <ArrowRight className="ml-2 h-4 w-4" /></a>
               </Button>
               <Button
-                onClick={onProtectedClick}
+                asChild
                 className="bg-foreground hover:bg-foreground/90 text-background rounded-full px-8 py-6 text-base font-sans"
               >
-                Für Unternehmen <ArrowRight className="ml-2 h-4 w-4" />
+                <a href="#private">Für Privatpersonen <ArrowRight className="ml-2 h-4 w-4" /></a>
               </Button>
             </div>
           </div>
