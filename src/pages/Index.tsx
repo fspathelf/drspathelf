@@ -2,6 +2,9 @@ import { useState } from "react";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import IntroSection from "@/components/IntroSection";
+import EnterpriseSection from "@/components/EnterpriseSection";
+import ReferencesSection from "@/components/ReferencesSection";
+import ContactSection from "@/components/ContactSection";
 import AboutMeSection from "@/components/AboutMeSection";
 import CollaborationCTASection from "@/components/CollaborationCTASection";
 import OffersSection from "@/components/OffersSection";
@@ -37,13 +40,16 @@ const Index = () => {
 
   return (
     <div className="min-h-screen bg-background">
-      <Navbar onProtectedClick={handleProtectedClick} />
-      <HeroSection onProtectedClick={handleProtectedClick} />
+      <Navbar />
+      <HeroSection />
       <IntroSection />
+      <EnterpriseSection />
+      <ReferencesSection />
       <OffersSection onProtectedClick={handleProtectedClick} />
       <TestimonialsSection />
       <AboutMeSection />
       <CollaborationCTASection />
+      <ContactSection />
       {unlocked && (
         <>
           <FeaturesSection />

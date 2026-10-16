@@ -30,7 +30,7 @@ const offers = [
 
 const OffersSection = ({ onProtectedClick }: OffersSectionProps) => {
   return (
-    <section id="offers" className="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-cream-dark/30">
+    <section id="private" className="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-cream-dark/30">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="font-serif text-3xl lg:text-4xl font-medium text-foreground">
