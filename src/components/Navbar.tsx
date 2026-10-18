@@ -8,8 +8,7 @@ const Navbar = () => {
 
   const navLinks = [
     { label: "Über mich", href: "#about" },
-    { label: "Für Unternehmen", href: "#enterprise" },
-    { label: "Für Privatpersonen", href: "#private" },
+    { label: "Für Hersteller", href: "#enterprise" },
     { label: "Referenzen", href: "#references" },
   ];
 
