@@ -45,8 +45,7 @@ const Index = () => {
       <IntroSection />
       <EnterpriseSection />
       <ReferencesSection />
-      {/* vorerst ausgeblendet: Angebote für Privatpersonen */}
-      {/* <OffersSection onProtectedClick={handleProtectedClick} /> */}
+      <OffersSection onProtectedClick={handleProtectedClick} />
       <TestimonialsSection />
       <AboutMeSection />
       <CollaborationCTASection />
