@@ -8,7 +8,7 @@ const Navbar = () => {
 
   const navLinks = [
     { label: "Über mich", href: "#about" },
-    { label: "Für Unternehmen", href: "#enterprise" },
+    { label: "Kooperationsmöglichkeiten", href: "#enterprise" },
     { label: "Für Privatpersonen", href: "#private" },
     { label: "Referenzen", href: "#references" },
   ];
@@ -38,7 +38,7 @@ const Navbar = () => {
               asChild
               className="bg-foreground text-background hover:bg-foreground/90 rounded-full px-6 font-sans text-sm"
             >
-              <a href="#contact">Kontakt <ArrowRight className="ml-1 h-4 w-4" /></a>
+              <a href="#contact">Zusammenarbeit anfragen <ArrowRight className="ml-1 h-4 w-4" /></a>
             </Button>
           </div>
 
@@ -65,7 +65,7 @@ const Navbar = () => {
               asChild
               className="mt-3 w-full bg-foreground text-background hover:bg-foreground/90 rounded-full font-sans text-sm"
             >
-              <a href="#contact" onClick={() => setIsOpen(false)}>Kontakt <ArrowRight className="ml-1 h-4 w-4" /></a>
+              <a href="#contact" onClick={() => setIsOpen(false)}>Zusammenarbeit anfragen <ArrowRight className="ml-1 h-4 w-4" /></a>
             </Button>
           </div>
         )}

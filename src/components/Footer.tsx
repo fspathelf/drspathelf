@@ -14,7 +14,7 @@ const Footer = ({ onProtectedClick }: FooterProps) => {
 
   const navLinks = [
     { label: "Über mich", href: "#about" },
-    { label: "Für Unternehmen", href: "#enterprise" },
+    { label: "Kooperationsmöglichkeiten", href: "#enterprise" },
     { label: "Für Privatpersonen", href: "#private" },
     { label: "Referenzen", href: "#references" },
     { label: "Kontakt", href: "#contact" },
