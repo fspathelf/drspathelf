@@ -37,14 +37,17 @@ const AboutMeSection = () => {
             </p>
             <p>
               In meiner Arbeit verbinde ich medizinisches Wissen mit konkreter
-              Umsetzung im Alltag. Ich entwickle individuelle Nährstoffstrategien
-              auf Basis deiner Werte und aktueller wissenschaftlicher
-              Erkenntnisse. So, dass sie wirklich zu dir passen und umsetzbar sind.
+              Umsetzung. Ich entwickle individuelle Nährstoffstrategien auf Basis
+              der vorliegenden Werte und aktueller wissenschaftlicher Erkenntnisse
+              – so, dass sie wirklich passen und im Alltag umsetzbar sind.
             </p>
             <p>
-              Neben der Arbeit mit Privatpersonen begleite ich auch Unternehmen im
-              Bereich Nahrungsergänzung: von der Produktentwicklung bis zur
-              gezielten Ansprache der richtigen Zielgruppe.
+              Heute begleite ich Hersteller und Marken im Bereich
+              Nahrungsergänzung: von der wissenschaftlichen Produktentwicklung
+              über Evidenz und Claims bis zur gezielten Ansprache der richtigen
+              Zielgruppe. Meine Erfahrung aus der ärztlichen Arbeit mit
+              individuellen Nährstoffstrategien fließt dabei direkt in die
+              Produkte ein.
             </p>
           </div>
 

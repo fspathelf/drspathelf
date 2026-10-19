@@ -32,15 +32,9 @@ const HeroSection = () => {
             <div className="flex flex-col sm:flex-row gap-4">
               <Button
                 asChild
-                className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full px-8 py-6 text-base font-sans"
+                className="bg-gold hover:bg-gold-light text-primary-foreground rounded-full px-8 py-6 text-base font-sans"
               >
-                <a href="#enterprise">Für Unternehmen <ArrowRight className="ml-2 h-4 w-4" /></a>
-              </Button>
-              <Button
-                asChild
-                className="bg-foreground hover:bg-foreground/90 text-background rounded-full px-8 py-6 text-base font-sans"
-              >
-                <a href="#private">Für Privatpersonen <ArrowRight className="ml-2 h-4 w-4" /></a>
+                <a href="#enterprise">Kooperationsmöglichkeiten <ArrowRight className="ml-2 h-4 w-4" /></a>
               </Button>
             </div>
           </div>

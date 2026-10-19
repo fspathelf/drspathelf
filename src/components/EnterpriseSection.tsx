@@ -21,7 +21,7 @@ export default function EnterpriseSection() {
     <section id="enterprise" className="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-cream-dark/30">
       <div className="max-w-7xl mx-auto">
         <div className="max-w-3xl mx-auto text-center mb-14">
-          <p className="font-sans text-sm text-primary mb-4">Für Unternehmen</p>
+          <p className="font-sans text-sm text-primary mb-4">KOOPERATIONSMÖGLICHKEITEN</p>
           <h2 className="font-serif text-3xl lg:text-4xl font-medium text-foreground mb-6">Wissenschaft, die Ihre Produkte glaubwürdig macht.</h2>
           <p className="font-sans text-base lg:text-lg text-muted-foreground leading-relaxed">Ich begleite Ihre Marke, Ihr Gründungsteam oder Ihr Unternehmen von der Rezeptur bis zur Kommunikation: evidenzbasiert, regulatorisch sauber und auf Ihre Zielgruppe abgestimmt.</p>
         </div>
@@ -45,7 +45,7 @@ export default function EnterpriseSection() {
               </li>
             ))}
           </ol>
-          <div className="text-center mt-10"><Button asChild size="lg" className="rounded-full px-8 font-sans"><a href="#contact">Erstgespräch anfragen <ArrowRight className="ml-2 h-4 w-4" /></a></Button></div>
+          <div className="text-center mt-10"><Button asChild size="lg" className="bg-gold hover:bg-gold-light text-primary-foreground rounded-full px-8 font-sans"><a href="#contact">Zusammenarbeit anfragen <ArrowRight className="ml-2 h-4 w-4" /></a></Button></div>
         </div>
       </div>
     </section>
