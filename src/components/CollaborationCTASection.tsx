@@ -19,7 +19,11 @@ const CollaborationCTASection = () => {
               className="rounded-full px-8 py-6 text-base font-sans"
               asChild
             >
-              <a href="#contact">
+              <a
+                href="https://tidycal.de/florianspathelf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <Calendar className="mr-2 h-5 w-5" />
                 Termin auswählen
               </a>
