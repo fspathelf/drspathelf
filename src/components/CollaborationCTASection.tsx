@@ -20,7 +20,7 @@ const CollaborationCTASection = () => {
               asChild
             >
               <a
-                href="https://tidycal.de/florianspathelf"
+                href="https://tidycal.com/florianspathelf"
                 target="_blank"
                 rel="noopener noreferrer"
               >
