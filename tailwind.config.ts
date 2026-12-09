@@ -14,8 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        serif: ["Playfair Display", "serif"],
-        sans: ["Inter", "sans-serif"],
+        serif: ["Young Serif", "Georgia", "serif"],
+        sans: ["Hanken Grotesk Variable", "system-ui", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -50,6 +50,14 @@ export default {
         card: {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
+        },
+        wald: "hsl(var(--wald))",
+        moos: "hsl(var(--moos))",
+        blatt: "hsl(var(--blatt))",
+        papier: "hsl(var(--papier))",
+        sanddorn: {
+          DEFAULT: "hsl(var(--sanddorn))",
+          tief: "hsl(var(--sanddorn-tief))",
         },
         gold: {
           DEFAULT: "hsl(var(--gold))",

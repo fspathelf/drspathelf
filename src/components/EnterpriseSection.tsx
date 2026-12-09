@@ -1,51 +1,50 @@
-import { ArrowRight, FlaskConical, Users, FileCheck, Fingerprint, BookOpen, Presentation } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { LINKTREE_URL } from "@/lib/links";
 
-const services = [
-  { title: "Rezeptur- & Produktentwicklung", icon: FlaskConical, text: "Von der wissenschaftlichen Idee zur durchdachten Rezeptur: Inhaltsstoffe, Kombinationen und Dosierungen mit klarer Zielsetzung." },
-  { title: "Wissenschaftliches Advisory & Beiratsrolle", icon: Users, text: "Wissenschaftliche Orientierung für strategische Entscheidungen und eine langfristige Zusammenarbeit auf Augenhöhe." },
-  { title: "Evidenz, Studien & Claims", icon: FileCheck, text: "Einordnung der Studienlage und wissenschaftliche Dokumentation als Grundlage für regulatorisch saubere Kommunikation." },
-  { title: "Personalisierungskonzepte", icon: Fingerprint, text: "Biomarker, Bedarfsanalyse und Dosierung: individuelle Bedürfnisse in nachvollziehbare Produktkonzepte übersetzen." },
-  { title: "Wissenschaftlich fundierter Content & Aufklärung", icon: BookOpen, text: "Komplexe Zusammenhänge verständlich vermitteln – glaubwürdig, fundiert und auf Ihre Zielgruppe abgestimmt." },
-  { title: "Schulungen für Teams & Vertrieb", icon: Presentation, text: "Wissen, das Ihre Teams sicher anwenden und im Gespräch verständlich weitergeben können." },
-];
-const steps = [
-  { title: "Erstgespräch", text: "Ihre Ziele, Herausforderungen und Erwartungen kennenlernen." },
-  { title: "Analyse & Konzept", text: "Die Ausgangslage prüfen und einen fundierten Fahrplan entwickeln." },
-  { title: "Umsetzung", text: "Rezeptur, Evidenz und Kommunikation gezielt zusammenbringen." },
-  { title: "Begleitung & Evaluation", text: "Ergebnisse einordnen und die nächsten Schritte gemeinsam gestalten." },
+const areas = [
+  {
+    title: "Medical Advisory",
+    text: "Wissenschaftliche Beratung und Produktentwicklung für Health- & Supplement-Brands.",
+    action: { label: "Zusammenarbeit anfragen", href: "#contact" },
+  },
+  {
+    title: "Prävention & Mikronährstoffe",
+    text: "Individuelle Gesundheitsstrategien auf Basis von Lebensstil, Biomarkern und Nährstoffen.",
+    action: { label: "Termin buchen", href: "#termin" },
+  },
+  {
+    title: "Healthy Habits",
+    text: "Mein Newsletter über Healthy Longevity, Naturmedizin und gesunde Gewohnheiten, die ins echte Leben passen.",
+    action: { label: "Newsletter ansehen", href: "#newsletter" },
+  },
+  {
+    title: "Speaker & Autorin",
+    text: "Vorträge, Workshops und Beiträge rund um Healthy Longevity, Healthy Habits und mehr.",
+    action: { label: "Vorträge und Beiträge auf Linktree", href: LINKTREE_URL, external: true },
+  },
 ];
 
 export default function EnterpriseSection() {
   return (
-    <section id="enterprise" className="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-cream-dark/30">
-      <div className="max-w-7xl mx-auto">
-        <div className="max-w-3xl mx-auto text-center mb-14">
-          <p className="font-sans text-sm text-primary mb-4">KOOPERATIONSMÖGLICHKEITEN</p>
-          <h2 className="font-serif text-3xl lg:text-4xl font-medium text-foreground mb-6">Wissenschaft, die Ihre Produkte glaubwürdig macht.</h2>
-          <p className="font-sans text-base lg:text-lg text-muted-foreground leading-relaxed">Ich begleite Ihre Marke, Ihr Gründungsteam oder Ihr Unternehmen von der Rezeptur bis zur Kommunikation: evidenzbasiert, regulatorisch sauber und auf Ihre Zielgruppe abgestimmt.</p>
-        </div>
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {services.map(({ title, icon: Icon, text }) => (
-            <article key={title} className="bg-background border border-border rounded-lg p-7">
-              <Icon className="h-7 w-7 text-secondary mb-5" strokeWidth={1.5} />
-              <h3 className="font-serif text-xl font-medium mb-3">{title}</h3>
-              <p className="font-sans text-sm text-muted-foreground leading-relaxed">{text}</p>
+    <section id="enterprise" className="bg-papier px-5 py-20 sm:px-8 lg:py-28">
+      <div className="mx-auto max-w-7xl">
+        <h2 className="text-4xl lg:text-5xl">Woran ich arbeite</h2>
+        <div className="mt-12 grid border-t border-wald md:grid-cols-2">
+          {areas.map((area, index) => (
+            <article
+              key={area.title}
+              className={`flex flex-col gap-4 border-b border-border py-10 md:pr-12 ${index % 2 === 1 ? "md:border-l md:pl-12" : ""}`}
+            >
+              <h3 className="text-3xl">{area.title}</h3>
+              <p className="max-w-md text-lg leading-relaxed text-muted-foreground">{area.text}</p>
+              <a
+                href={area.action.href}
+                {...(area.action.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                className="mt-2 self-start font-semibold text-sanddorn-tief underline decoration-sanddorn decoration-2 underline-offset-4 hover:text-wald"
+              >
+                {area.action.label}
+              </a>
             </article>
           ))}
-        </div>
-        <div className="mt-16 lg:mt-20">
-          <h3 className="font-serif text-2xl lg:text-3xl font-medium text-center mb-10">So arbeiten wir zusammen</h3>
-          <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {steps.map((step, index) => (
-              <li key={step.title} className="border-t border-primary/40 pt-5">
-                <span className="font-serif text-3xl text-primary">0{index + 1}</span>
-                <h4 className="font-serif text-xl my-3">{step.title}</h4>
-                <p className="font-sans text-sm text-muted-foreground leading-relaxed">{step.text}</p>
-              </li>
-            ))}
-          </ol>
-          <div className="text-center mt-10"><Button asChild size="lg" className="bg-gold hover:bg-gold-light text-primary-foreground rounded-full px-8 font-sans"><a href="#contact">Zusammenarbeit anfragen <ArrowRight className="ml-2 h-4 w-4" /></a></Button></div>
         </div>
       </div>
     </section>

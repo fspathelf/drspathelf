@@ -1,36 +1,39 @@
+@import "@fontsource/young-serif/400.css";
+@import "@fontsource-variable/hanken-grotesk/wght.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    --background: 40 33% 97%;
-    --foreground: 30 10% 15%;
+    --background: 90 17% 93%;
+    --foreground: 141 19% 15%;
 
-    --card: 40 33% 97%;
-    --card-foreground: 30 10% 15%;
+    --card: 80 14% 97%;
+    --card-foreground: 141 19% 15%;
 
-    --popover: 40 33% 97%;
-    --popover-foreground: 30 10% 15%;
+    --popover: 80 14% 97%;
+    --popover-foreground: 141 19% 15%;
 
-    --primary: 42 52% 53%;
-    --primary-foreground: 40 33% 97%;
+    --primary: 26 84% 36%;
+    --primary-foreground: 80 14% 97%;
 
-    --secondary: 140 15% 40%;
-    --secondary-foreground: 40 33% 97%;
+    --secondary: 142 17% 22%;
+    --secondary-foreground: 80 14% 97%;
 
-    --muted: 40 20% 92%;
-    --muted-foreground: 30 10% 45%;
+    --muted: 95 12% 88%;
+    --muted-foreground: 138 8% 33%;
 
-    --accent: 140 15% 40%;
-    --accent-foreground: 40 33% 97%;
+    --accent: 142 17% 22%;
+    --accent-foreground: 80 14% 97%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 35 20% 88%;
-    --input: 35 20% 88%;
-    --ring: 42 52% 53%;
+    --border: 105 10% 80%;
+    --input: 105 10% 74%;
+    --ring: 26 84% 36%;
 
     --radius: 0.5rem;
 
@@ -43,15 +46,23 @@
     --sidebar-border: 35 20% 88%;
     --sidebar-ring: 42 52% 53%;
 
-    --gold: 42 52% 53%;
-    --gold-light: 42 52% 63%;
-    --sage: 140 15% 40%;
-    --sage-light: 140 15% 90%;
-    --cream: 40 33% 97%;
-    --cream-warm: 46 68% 96%;
-    --cream-dark: 40 20% 92%;
-    --brown: 30 10% 15%;
-    --brown-light: 30 10% 35%;
+    --gold: 26 84% 36%;
+    --gold-light: 26 75% 44%;
+    --sage: 142 17% 22%;
+    --sage-light: 125 10% 75%;
+    --cream: 80 14% 97%;
+    --cream-warm: 90 17% 93%;
+    --cream-dark: 95 12% 88%;
+    --brown: 141 19% 15%;
+    --brown-light: 138 8% 33%;
+
+    /* Sanddorn-Palette */
+    --wald: 141 19% 15%;
+    --moos: 142 17% 22%;
+    --blatt: 125 10% 75%;
+    --papier: 80 14% 97%;
+    --sanddorn: 26 86% 53%;
+    --sanddorn-tief: 26 84% 36%;
   }
 }
 
@@ -62,11 +73,14 @@
 
   body {
     @apply bg-background text-foreground;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Hanken Grotesk Variable', system-ui, sans-serif;
+    font-feature-settings: "kern", "liga";
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Young Serif', Georgia, serif;
+    font-weight: 400;
+    text-wrap: balance;
   }
 }
 
@@ -82,4 +96,9 @@ section[id] {
   html {
     scroll-behavior: auto;
   }
+}
+
+:focus-visible {
+  outline: 2px solid hsl(var(--sanddorn));
+  outline-offset: 3px;
 }

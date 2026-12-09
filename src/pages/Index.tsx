@@ -6,8 +6,8 @@ import EnterpriseSection from "@/components/EnterpriseSection";
 import ReferencesSection from "@/components/ReferencesSection";
 import ContactSection from "@/components/ContactSection";
 import AboutMeSection from "@/components/AboutMeSection";
-import CollaborationCTASection from "@/components/CollaborationCTASection";
-import OffersSection from "@/components/OffersSection";
+import HealthyHabitsSection from "@/components/HealthyHabitsSection";
+import BookingSection from "@/components/BookingSection";
 import FeaturesSection from "@/components/FeaturesSection";
 import AboutSection from "@/components/AboutSection";
 import ClassesSection from "@/components/ClassesSection";
@@ -45,10 +45,10 @@ const Index = () => {
       <IntroSection />
       <EnterpriseSection />
       <ReferencesSection />
-      <OffersSection onProtectedClick={handleProtectedClick} />
       <TestimonialsSection />
+      <HealthyHabitsSection />
       <AboutMeSection />
-      <CollaborationCTASection />
+      <BookingSection />
       <ContactSection />
       {unlocked && (
         <>

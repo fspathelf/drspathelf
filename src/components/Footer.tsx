@@ -1,77 +1,63 @@
-import { Linkedin, Instagram } from "lucide-react";
 import { Link } from "react-router-dom";
-import logo from "@/assets/logo.png";
+import { CONTACT_EMAIL, LINKTREE_URL } from "@/lib/links";
 
 interface FooterProps {
   onProtectedClick: () => void;
 }
 
+const navLinks = [
+  { label: "Woran ich arbeite", href: "#enterprise" },
+  { label: "Projekte", href: "#references" },
+  { label: "Newsletter", href: "#newsletter" },
+  { label: "Über mich", href: "#about" },
+  { label: "Termin buchen", href: "#termin" },
+  { label: "Kontakt", href: "#contact" },
+];
+
+const linkClass = "text-blatt transition-colors hover:text-papier";
+
 const Footer = ({ onProtectedClick }: FooterProps) => {
-  const handleClick = (e: React.MouseEvent) => {
-    e.preventDefault();
-    onProtectedClick();
-  };
-
-  const navLinks = [
-    { label: "Über mich", href: "#about" },
-    { label: "Kooperationsmöglichkeiten", href: "#enterprise" },
-    { label: "Referenzen", href: "#references" },
-    { label: "Kontakt", href: "#contact" },
-    { label: "Newsletter", href: "#newsletter" },
-  ];
-
-  const socials = [
-    {
-      label: "LinkedIn",
-      href: "https://www.linkedin.com",
-      Icon: Linkedin,
-    },
-    {
-      label: "Instagram",
-      href: "https://www.instagram.com",
-      Icon: Instagram,
-    },
-  ];
-
   return (
-    <footer className="border-t border-border py-12 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto flex flex-col items-center gap-8">
-        <img src={logo} alt="Logo" className="h-12 w-12 object-contain" />
-
-        <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
+    <footer className="bg-wald px-5 py-14 text-sm text-papier sm:px-8">
+      <div className="mx-auto grid max-w-7xl gap-10 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)_minmax(0,1fr)]">
+        <div>
+          <p className="font-serif text-2xl">Dr. med. Lisa-Marlen Spathelf</p>
+          <p className="mt-2 text-blatt">Natur als Basis. Wissenschaft als Kompass.</p>
+          <a href={`mailto:${CONTACT_EMAIL}`} className={`mt-6 inline-block ${linkClass}`}>
+            {CONTACT_EMAIL}
+          </a>
+        </div>
+        <ul className="space-y-3">
           {navLinks.map((link) => (
-            <a
-              key={link.label}
-              href={link.href}
-              onClick={link.href === "#newsletter" ? handleClick : undefined}
-              className="font-sans text-sm text-muted-foreground hover:text-foreground transition-colors"
-            >
-              {link.label}
-            </a>
+            <li key={link.href}>
+              <a href={link.href} className={linkClass}>
+                {link.label}
+              </a>
+            </li>
           ))}
-          <Link to="/impressum" className="font-sans text-sm text-muted-foreground hover:text-foreground transition-colors">Impressum</Link>
-          <Link to="/datenschutz" className="font-sans text-sm text-muted-foreground hover:text-foreground transition-colors">Datenschutz</Link>
-        </div>
-
-        <div className="flex items-center gap-4">
-          {socials.map(({ label, href, Icon }) => (
-            <a
-              key={label}
-              href={href}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={label}
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-gold text-primary-foreground hover:bg-gold-light transition-colors"
-            >
-              <Icon className="h-5 w-5" />
+        </ul>
+        <ul className="space-y-3">
+          <li>
+            <a href={LINKTREE_URL} target="_blank" rel="noopener noreferrer" className={linkClass}>
+              Linktree
             </a>
-          ))}
-        </div>
-
-        <p className="font-sans text-sm text-muted-foreground text-center">
-          © {new Date().getFullYear()} Dr. Lisa-Marlen Spathelf. Alle Rechte vorbehalten.
-        </p>
+          </li>
+          <li>
+            <Link to="/impressum" className={linkClass}>Impressum</Link>
+          </li>
+          <li>
+            <Link to="/datenschutz" className={linkClass}>Datenschutz</Link>
+          </li>
+          <li>
+            <button type="button" onClick={onProtectedClick} className={linkClass}>
+              Archiv
+            </button>
+          </li>
+        </ul>
       </div>
+      <p className="mx-auto mt-12 max-w-7xl border-t border-moos pt-6 text-blatt">
+        © {new Date().getFullYear()} Dr. med. Lisa-Marlen Spathelf
+      </p>
     </footer>
   );
 };

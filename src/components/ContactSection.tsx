@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from "react";
-import { Mail, ArrowRight } from "lucide-react";
+import { Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -38,33 +38,32 @@ export default function ContactSection() {
   }
 
   return (
-    <section id="contact" className="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-cream-dark/30">
+    <section id="contact" className="px-5 py-20 sm:px-8 lg:py-28">
       <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 lg:gap-20">
         <div>
-          <p className="font-sans text-sm text-primary mb-4">Kontakt</p>
-          <h2 className="font-serif text-3xl lg:text-4xl font-medium mb-6">Lassen Sie uns über Ihr Vorhaben sprechen.</h2>
-          <p className="font-sans text-base lg:text-lg text-muted-foreground leading-relaxed mb-6">Ob Produktentwicklung, wissenschaftliche Beratung oder langfristige Zusammenarbeit: Erzählen Sie mir, was Sie vorhaben und wobei Sie Unterstützung suchen.</p>
+          <h2 className="mb-6 text-4xl leading-tight lg:text-5xl">Zusammenarbeit anfragen</h2>
+          <p className="font-sans text-base lg:text-lg text-muted-foreground leading-relaxed mb-6">Ob Produktentwicklung, Medical Advisory, Vortrag oder Workshop: Erzählen Sie mir, was Sie vorhaben und wobei Sie Unterstützung suchen.</p>
           <p className="font-sans text-sm text-muted-foreground mb-6">Sie erhalten in der Regel innerhalb von 2 Werktagen eine Antwort.</p>
-          <a href="mailto:kontakt@drspathelf.de" className="inline-flex items-center gap-2 font-sans text-secondary break-all"><Mail className="h-5 w-5 shrink-0" />kontakt@drspathelf.de</a>
+          <a href="mailto:kontakt@drspathelf.de" className="inline-flex items-center gap-2 break-all font-semibold text-sanddorn-tief underline decoration-sanddorn decoration-2 underline-offset-4"><Mail className="h-5 w-5 shrink-0" />kontakt@drspathelf.de</a>
         </div>
         <form onSubmit={handleSubmit} noValidate className="space-y-6">
           <div className="grid sm:grid-cols-2 gap-5">
             {fields.map((field) => (
               <div key={field.name} className="space-y-2">
                 <Label htmlFor={`contact-${field.name}`}>{field.label}</Label>
-                <Input id={`contact-${field.name}`} name={field.name} type={field.name === "email" ? "email" : "text"} autoComplete={field.autoComplete} required maxLength={field.name === "email" ? 255 : 100} aria-invalid={Boolean(errors[field.name])} aria-describedby={errors[field.name] ? `error-${field.name}` : undefined} className="h-12" />
+                <Input id={`contact-${field.name}`} name={field.name} type={field.name === "email" ? "email" : "text"} autoComplete={field.autoComplete} required maxLength={field.name === "email" ? 255 : 100} aria-invalid={Boolean(errors[field.name])} aria-describedby={errors[field.name] ? `error-${field.name}` : undefined} className="h-12 bg-papier" />
                 {errors[field.name] && <p id={`error-${field.name}`} className="text-sm text-destructive" role="alert">{errors[field.name]}</p>}
               </div>
             ))}
           </div>
           <div className="space-y-2">
             <Label htmlFor="contact-message">Nachricht</Label>
-            <Textarea id="contact-message" name="message" required maxLength={1000} rows={6} aria-invalid={Boolean(errors.message)} aria-describedby={errors.message ? "error-message" : undefined} />
+            <Textarea id="contact-message" name="message" required maxLength={1000} rows={6} className="bg-papier" aria-invalid={Boolean(errors.message)} aria-describedby={errors.message ? "error-message" : undefined} />
             {errors.message && <p id="error-message" className="text-sm text-destructive" role="alert">{errors.message}</p>}
           </div>
           <p className="font-sans text-sm text-muted-foreground">Ihre Anfrage wird in Ihrem E-Mail-Programm geöffnet. Bitte senden Sie die E-Mail dort ab.</p>
-          <Button type="submit" size="lg" className="rounded-full px-8 font-sans">Anfrage per E-Mail öffnen <ArrowRight className="ml-2 h-4 w-4" /></Button>
-          {opened && <p role="status" className="font-sans text-sm text-secondary">Die E-Mail-Übergabe wurde gestartet. Ihre Anfrage ist noch nicht versendet. Falls sich kein E-Mail-Programm öffnet, schreiben Sie direkt an kontakt@drspathelf.de.</p>}
+          <Button type="submit" size="lg" className="h-auto rounded-md bg-wald px-7 py-4 text-base font-semibold text-papier hover:bg-moos">Anfrage per E-Mail öffnen</Button>
+          {opened && <p role="status" className="font-sans text-sm text-foreground">Die E-Mail-Übergabe wurde gestartet. Ihre Anfrage ist noch nicht versendet. Falls sich kein E-Mail-Programm öffnet, schreiben Sie direkt an kontakt@drspathelf.de.</p>}
         </form>
       </div>
     </section>

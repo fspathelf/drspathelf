@@ -1,71 +1,71 @@
 import { useState } from "react";
-import { Menu, X, ArrowRight } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Menu, X } from "lucide-react";
 import logo from "@/assets/logo.png";
+
+const navLinks = [
+  { label: "Woran ich arbeite", href: "#enterprise" },
+  { label: "Projekte", href: "#references" },
+  { label: "Newsletter", href: "#newsletter" },
+  { label: "Über mich", href: "#about" },
+];
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
 
-  const navLinks = [
-    { label: "Über mich", href: "#about" },
-    { label: "Kooperationsmöglichkeiten", href: "#enterprise" },
-    { label: "Referenzen", href: "#references" },
-  ];
-
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 lg:h-20">
-          <a href="#home" className="flex items-center gap-2">
-            <img src={logo} alt="Logo" className="h-10 w-10 object-contain" />
+    <nav aria-label="Hauptnavigation" className="fixed inset-x-0 top-0 z-50 bg-wald px-5 text-papier sm:px-8">
+      <div className="mx-auto max-w-7xl">
+        <div className="flex h-16 items-center justify-between gap-6 lg:h-20">
+          <a href="#home" className="flex items-center gap-3">
+            <img src={logo} alt="" className="h-9 w-9 rounded-full bg-papier object-contain p-0.5" />
+            <span className="font-serif text-lg">Dr. Lisa-Marlen Spathelf</span>
           </a>
 
-          <div className="hidden lg:flex items-center gap-8">
+          <div className="hidden items-center gap-8 lg:flex">
             {navLinks.map((link) => (
-              <a
-                key={link.label}
-                href={link.href}
-                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
-              >
+              <a key={link.href} href={link.href} className="text-sm text-blatt transition-colors hover:text-papier">
                 {link.label}
               </a>
             ))}
-          </div>
-
-          <div className="hidden lg:block">
-            <Button
-              asChild
-              className="bg-foreground text-background hover:bg-foreground/90 rounded-full px-6 font-sans text-sm"
+            <a
+              href="#termin"
+              className="rounded-md bg-sanddorn px-5 py-2.5 text-sm font-semibold text-wald transition-colors hover:bg-papier"
             >
-              <a href="#contact">Zusammenarbeit anfragen <ArrowRight className="ml-1 h-4 w-4" /></a>
-            </Button>
+              Termin buchen
+            </a>
           </div>
 
-          <Button variant="ghost" size="icon" className="lg:hidden" aria-label={isOpen ? "Menü schließen" : "Menü öffnen"} aria-expanded={isOpen} onClick={() => setIsOpen(!isOpen)}>
+          <button
+            type="button"
+            className="flex h-11 w-11 items-center justify-center rounded-md lg:hidden"
+            aria-label={isOpen ? "Menü schließen" : "Menü öffnen"}
+            aria-expanded={isOpen}
+            aria-controls="mobile-menu"
+            onClick={() => setIsOpen(!isOpen)}
+          >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
-          </Button>
+          </button>
         </div>
 
         {isOpen && (
-          <div className="lg:hidden pb-4 border-t border-border pt-4">
+          <div id="mobile-menu" className="border-t border-moos pb-5 pt-3 lg:hidden">
             {navLinks.map((link) => (
               <a
-                key={link.label}
+                key={link.href}
                 href={link.href}
-                className="block py-2 text-sm font-medium text-muted-foreground hover:text-foreground"
-                onClick={() => {
-                  setIsOpen(false);
-                }}
+                className="block py-3 text-base text-blatt hover:text-papier"
+                onClick={() => setIsOpen(false)}
               >
                 {link.label}
               </a>
             ))}
-            <Button
-              asChild
-              className="mt-3 w-full bg-foreground text-background hover:bg-foreground/90 rounded-full font-sans text-sm"
+            <a
+              href="#termin"
+              onClick={() => setIsOpen(false)}
+              className="mt-3 block rounded-md bg-sanddorn py-3 text-center font-semibold text-wald"
             >
-              <a href="#contact" onClick={() => setIsOpen(false)}>Zusammenarbeit anfragen <ArrowRight className="ml-1 h-4 w-4" /></a>
-            </Button>
+              Termin buchen
+            </a>
           </div>
         )}
       </div>
